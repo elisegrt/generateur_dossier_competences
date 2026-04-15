@@ -1,0 +1,292 @@
+{
+    "metadata": {
+        "target_language": "fr",
+        "template_version": "1.2"
+    },
+    "profil": {
+        "experience_years": "10 ans",
+        "title": "INGENIEUR ETUDE H-F"
+    },
+    "educations": [
+        {
+            "start_date": "2016",
+            "end_date": "",
+            "title": "Master Ingénieur des Systèmes Automatisés",
+            "school": "Université Lyon 1/ INSA Lyon / ECL",
+            "descriptions": []
+        },
+        {
+            "start_date": "2014",
+            "end_date": "",
+            "title": "Licence EEA",
+            "school": "Université Lyon 1",
+            "descriptions": []
+        }
+    ],
+    "certifications": [],
+    "skills": [
+        {
+            "category": "Compétences métiers",
+            "descriptions": [
+                "Besoins projet, Besoins utilisateurs, Gestion de projet, Machines spéciales, Allen-Bradley, Cahier des charges, Contrôleur logique programmable, IHM, Mécatronique, Recherche & développement, Schéma électrique, Travail en équipe, Analyse des risques, Formation du personnel, Machines-outils, Omron, Sous-traitance, Support utilisateur, Usinage, Appel d'offres, Commande fournisseur, Gestion de prestataires, Maintenance industrielle, Opération en salle blanche, Communication écrite, Amélioration continue, Commissioning, Qualification & Validation, Ligne d'assemblage, Rédaction technique, Automate, Communication client, Gestion de réunion, Ligne de production, Production industrielle, Schneider Electric, Support technique, Actionneur pneumatique, Formation des utilisateurs, Gestion des exigences, MES, Programmation des commandes numériques, Supervision industrielle, Systèmes de sécurité industrielle, Vision industrielle, Audit, Contrôle numérique par ordinateur, Maintenance, Montée en cadence, Veille technologique, Leadership"
+            ]
+        },
+        {
+            "category": "Techniques",
+            "descriptions": [
+                "Informatique industrielle, Programmation d'automates, Cybersécurité, Analyse fonctionnelle, Analyse organique, Automatisation, Automatisation industrielle, Conception d'IHM, Conception électrique, FAT, Mise en service de projets, Schéma tuyauterie et instrumentation, Architecture logicielle, Gestion des données, Ingénierie des exigences, Pneumatique, Robotique, SAT, Sûreté nucléaire, Architecture d'un système, Architecture fonctionnelle, Base de données, Industrie 4.0, Ingénierie, Interface utilisateur"
+            ]
+        },
+        {
+            "category": "Logiciels",
+            "descriptions": [
+                "PL7, Rockwell FactoryTalk View Site Edition, Rockwell Studio5000, Schneider Vijeo Designer, Siemens Simatic WinCC, SEE Electrical"
+            ]
+        },
+        {
+            "category": "Méthodes",
+            "descriptions": [
+                "AMDEC"
+            ]
+        },
+        {
+            "category": "Outils",
+            "descriptions": [
+                "API, Cycle en V, GRAFCET, Siemens Simatic, Siemens TIA Portal, Standard Template Library, Véhicule à guidage automatique"
+            ]
+        },
+        {
+            "category": "Langages",
+            "descriptions": [
+                "Logique en échelle, CAPL, LabVIEW"
+            ]
+        },
+        {
+            "category": "Bases de données",
+            "descriptions": [
+                "Microsoft Access"
+            ]
+        },
+        {
+            "category": "Plateformes",
+            "descriptions": [
+                "Schneider EcoStruxure Control Expert, Schneider EcoStruxure Platform"
+            ]
+        },
+        {
+            "category": "Protocoles",
+            "descriptions": [
+                "EtherNet/IP, RFID"
+            ]
+        },
+        {
+            "category": "Normes et standards",
+            "descriptions": [
+                "Profibus, Profinet, SIL"
+            ]
+        },
+        {
+            "category": "Technologies",
+            "descriptions": [
+                "FANUC, SCADA"
+            ]
+        }
+    ],
+    "languages": [
+        {
+            "name": "Français",
+            "level": "Langue Maternelle"
+        },
+        {
+            "name": "Anglais",
+            "level": "Courant"
+        }
+    ],
+    "experiences": [
+        {
+            "enterprise": "AKKODIS",
+            "position": "Ingénieur d'étude",
+            "start_date": "Oct. 24",
+            "end_date": "Aujourd'hui",
+            "context": "Projet : EPR2 Intégré au sein du département CIC (Control, Instrumentation & Command) d’Edvance qui regroupe les équipes responsables de la conception, du pilotage technique et de la coordination des systèmes d’Instrumentation et de Contrôle-Commande (I&C) pour les réacteurs nucléaires (EPR, EPR2, etc.); intégré au groupe Overall I&C chargé de la vision d’ensemble et de la cohérence fonctionnelle et architecturale du système de contrôle-commande centralisé (I&C global), j'ai premièrement travaillé pour le noeur NOI sur le contrat Aménagement de la salle de commande EPR2:",
+            "tasks": [
+                {
+                    "title": "Ingénierie système du contrôle-commande",
+                    "descriptions": [
+                        "Définir et maintenir la cohérence fonctionnelle entre les différents systèmes I&C du réacteur (sûreté, process, contrôle machine, instrumentation, supervision, etc.).",
+                        "Élaborer et maintenir les architectures fonctionnelles et logiques globales (répartition des fonctions, interfaces, signaux, données).",
+                        "Participer à la structuration du référentiel I&C global (spécifications, matrices de signaux, nomenclatures, diagrammes fonctionnels).",
+                        "S’assurer de la traçabilité des exigences et du respect des standards et référentiels (normes nucléaires, exigences de sûreté EDF/ASN)."
+                    ]
+                },
+                {
+                    "title": "Coordination technique et intégration des systèmes",
+                    "descriptions": [
+                        "Garantir la bonne intégration des sous-systèmes I&C (provenant de différents lots ou fournisseurs).",
+                        "Analyser et traiter les interfaces fonctionnelles et matérielles entre systèmes (I&C de sûreté, contrôle-commande du process, systèmes auxiliaires, supervision).",
+                        "Préparer les revues techniques globales (revues d’architecture, d’intégration, de conformité).",
+                        "Participer aux analyses d’impacts techniques lors de modifications ou évolutions de conception."
+                    ]
+                },
+                {
+                    "title": "Support aux disciplines et à la validation",
+                    "descriptions": [
+                        "Fournir un appui technique aux équipes des différents lots I&C pour assurer la compatibilité et la cohérence des solutions techniques.",
+                        "Contribuer à la rédaction et à la validation des documents système (spécifications fonctionnelles globales, dossiers d’architecture, documents d’interfaces).",
+                        "Participer à la préparation de la mise en service en définissant les exigences de tests d’intégration et de validation système (essais en plateforme, FAT/SAT, etc.)."
+                    ]
+                },
+                {
+                    "title": "Outils et méthodologie",
+                    "descriptions": [
+                        "Travailler avec des outils de gestion des exigences et d’ingénierie système (ex. 3DX etc).",
+                        "Utiliser des outils de gestion documentaire (ex. EDT, SharePoint, PLM EDF).",
+                        "Participer à la structuration des processus d’ingénierie système, notamment la gestion de configuration et la traçabilité fonctionnelle."
+                    ]
+                },
+                {
+                    "title": "Analyse et identification des besoins et contraintes d'intégration de tous les éléments de la salle de commande allant de la structure de la salle (Génie civil, Bâtiment) aux équipements à l'intérieur (Moyens de Contrôle Commande de la centrale, immobiliers, mobiliers, électricité, lumière, HVAC, etc) dans le respect des exigences spécifiques liées au contexte nucléaire et aux évolutions technologiques, prenant en compte l'ergonomie et le facteur humain",
+                    "descriptions": []
+                },
+                {
+                    "title": "Processus itératif avec des ateliers pluridisciplinaires (Exploitant, GC, HVAC, Electricité, Bâtiment, FOH, etc)",
+                    "descriptions": []
+                },
+                {
+                    "title": "Intégration des retours d'expérience sur les installations existantes",
+                    "descriptions": []
+                },
+                {
+                    "title": "Livrables techniques et Validation immersive en réalité virtuelle et maquettes",
+                    "descriptions": []
+                },
+                {
+                    "title": "Coordination gloable des systèmes élémentaires I&C pour allocation aux sous-systèmes I&C",
+                    "descriptions": []
+                },
+                {
+                    "title": "Suivi de conformité des livrables pour l'intégration dans l'architecture globale par le sous-traitant",
+                    "descriptions": []
+                }
+            ],
+            "stack_list": "3DX, EDT, SharePoint, PLM EDF"
+        },
+        {
+            "enterprise": "AGAP2 MOONGY",
+            "position": "Ingénieur d'études en automatismes",
+            "start_date": "Janv. 19",
+            "end_date": "Déc. 24",
+            "context": "Ingénieur d'études en automatismes, j'ai effectué 3 missions pour le compte d'Agap2 (Moongy): la première chez NTN-SNR, la deuxième chez SYLENE pour GE Aix les Bains et la troisième chez ECM TECHNOLOGIES.",
+            "tasks": [
+                {
+                    "title": "ECM TECHNOLOGIES - Ingénieur Automaticien",
+                    "descriptions": [
+                        "de 09/2020 à 10/2024"
+                    ]
+                },
+                {
+                    "title": "Gestion de projets Cycle en V - Machines spéciales, comprenant",
+                    "descriptions": [
+                        "Conception : Analyses fonctionnelles et organiques, Matrices d'exigences, Cause&Effect, AMDEC, Analyse des risques, P&ID, Schémas électriques, Définition du système, Architecture Contrôle Commande SIL, PL, normes nucléaires.",
+                        "Réalisation : Automates, Automates de sécurité, IHM, supervision et applications informatiques",
+                        "Validation : Tests unitaires, plate-forme, fonctionnelles // FAT, SAT"
+                    ]
+                },
+                {
+                    "title": "Projet : Assistance technique - Ingénieur Automatisme et Informatique industrielle",
+                    "descriptions": [
+                        "Rattaché au Responsable du BE « Automatisme & Supervision », j'ai assuré la réalisation des systèmes industriels automatisés de fours industriels pour le compte de client dans le milieu métallurgique, électronique et nucléaire à l'international (usage de l'anglais).",
+                        "En étroite collaboration avec les ingénieurs des BE Mécanique, Procédés et Électrique, j'ai effectué:",
+                        "Étude et rédaction de l’analyse fonctionnelle des systèmes",
+                        "Développement des programmes automates (SIEMENS, Rockwell, Schneider) et des interfaces de supervision/IHM (Wonderware – In Touch, WinCC)",
+                        "Réalisation des tests et support aux agents techniques lors de la mise en service des installations dans nos ateliers et/ou sur site client",
+                        "machine), l’interlocuteur privilégié du client pour toutes les questions relatives au métier « Études Automatismes »."
+                    ]
+                },
+                {
+                    "title": "GE GRID SOLUTIONS - Ingénieur Automaticien",
+                    "descriptions": [
+                        "de 12/2019 à 03/2020",
+                        "Conception : études, analyse fonctionnelle, définition de l'architecture du système, liste des E/S, schémas électriques.",
+                        "Réalisation : IHM, PLC, SCADA, programmation logicielle, cycle en V",
+                        "Mise en service, FAT, SAT, IQ & OQ, formation des utilisateurs, Handover.",
+                        "Projet : Automatisation des Logettes GE Grid Aix les Bains",
+                        "J'intègre Sylène, une société spécialisée en ingénierie électrique et automatique industrielle, propose des solutions clés en main pour ses clients.",
+                        "L'objectif: réaliser les études et la programmation pour le retrofit de logettes chez GE Gid Aix les Bains."
+                    ]
+                },
+                {
+                    "title": "NTN SNR - Ingénieur Automaticien",
+                    "descriptions": [
+                        "de 04/2019 à 12/2019",
+                        "Suivre la fabrication de nouvelles machines avec les fournisseurs",
+                        "Lancer de nouveaux moyens de production et assurer le démarrage en usine",
+                        "Assurer la fiabilité du processus de production et la montée en cadence",
+                        "Fournir un support technique aux usines internationales",
+                        "Projet : Assistance technique - Mise en service de Moyens de production",
+                        "Chez NTN-SNR, j'intègre la direction des opération et développement de smoyens de production pour assurer le déploiement et la mise en service de nouveaux moyens de production, notamment des machines d'usinage et des lignes d'assemblage en Allemagne sur les sites de Mettmann et en France sur les sites de Alès."
+                    ]
+                }
+            ],
+            "stack_list": "SIEMENS, Rockwell, Schneider, Wonderware – In Touch, WinCC, PLC, SCADA, FAT, SAT, IQ & OQ, FANUC"
+        },
+        {
+            "enterprise": "MAE TECHNOLOGIES",
+            "position": "Ingénieur d'études",
+            "start_date": "Nov. 16",
+            "end_date": "Avril 19",
+            "context": "Ingénieur d'études en automatismes industrielles, j'ai effectué deux missions pour le compte de MAE Technologies: l'une chez Faurecia (Forvia) et la seconde chez Valeo.",
+            "tasks": [
+                {
+                    "title": "VALEO SYSTEME DE CONTROLE MOTEUR",
+                    "descriptions": [
+                        "de 07/2018 à 04/2019",
+                        "Rôle : Ingénieur Automaticien",
+                        "Assurer l'optimisation des programmes PLC",
+                        "Générer et développer des solutions d'amélioration sur les sujets d'automatisation",
+                        "Intervenir en support technique auprès de l'APU (assurer la formation des opérateurs sur les machines automatisées)",
+                        "Implémenter le système d'exécution de la fabrication (MES)"
+                    ]
+                },
+                {
+                    "title": "FAURECIA AUTOMATIVE SEATINGS (FORVIA)",
+                    "descriptions": [
+                        "de 11/2016 à 06/2018",
+                        "Rôle : Ingénieur Automaticien",
+                        "Faurecia Caligny, situé dans l’Orne, Normandie, est un site de production et de recherche spécialisé dans la fabrication de sièges pour l’industrie automobile. C’est une entité clé du groupe Faurecia, l’un* des principaux équipementiers automobiles mondiaux.*",
+                        "Chez Faurecia, en tant qu’ingénieur automaticien R&D au sein des services R&D Mécatronique et Articulations, j'ai évolué dans un environnement industriel axé sur l’innovation et la performance.",
+                        "Ma mission consistait à concevoir et implémenter des solutions d’automatisation pour les lignes de production automatisées, tout en respectant les exigences techniques et les standards de l’industrie automobile (Cycle en V ou RADIV) .",
+                        "J'étais également impliqué dans la définition des architectures logicielles et matérielles, en travaillant en collaboration avec des équipes multidisciplinaires et des partenaires internationaux pour des projets en France, Italie et Chine.",
+                        "Projet : R&D Conception de Lignes d'Assemblage Produits",
+                        "Définition des process d’industrialisation avec les pilotes mécanique",
+                        "Rédaction de spécifications techniques pour les parties automatismes et électricité (analyse fonctionnelle, expression de besoin, cahier des charges)",
+                        "Suivi, Essais et Validation de lignes chez les sous-traitants (FAT) avec déplacements sur sites internationaux",
+                        "Amélioration continue des lignes de production, implémentation et mise à niveau de nouveaux systèmes sur des postes de production avec déplacements sur sites internationaux",
+                        "Mise en place de systèmes de Supervision et MES.",
+                        "Conception de banc d’essais et tests sur produits mécatroniques"
+                    ]
+                }
+            ],
+            "stack_list": "PLC, MES, EtherNet/IP, Profinet, Profibus, GRAFCET, Siemens TIA Portal, Schneider EcoStruxure Control Expert, Siemens Simatic WinCC, Microsoft Access, CAPL, LabVIEW, RFID, SEE Electrical, SCADA"
+        },
+        {
+            "enterprise": "AIRBUS",
+            "position": "Chargé d'affaires Electricité Automatismes",
+            "start_date": "Janv. 16",
+            "end_date": "Juil. 16",
+            "context": "",
+            "tasks": [
+                {
+                    "title": "Pour le département Outillages du site Airbus",
+                    "descriptions": [
+                        "Gestion et suivi intégral des projets d'amélioration de l'automatisation",
+                        "Conception et mise en œuvre d'outils de sécurité industrielle et d'automatisation",
+                        "Audit et Gestion des radiofréquences industrielles et informatiques"
+                    ]
+                }
+            ],
+            "stack_list": "SEE Electrical, Siemens Simatic, Siemens TIA Portal, Véhicule à guidage automatique"
+        }
+    ],
+    "projects": []
+}

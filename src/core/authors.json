@@ -1,0 +1,22 @@
+{
+    "franck": {
+        "name": "Franck KABRI",
+        "phone": "06 82 65 10 28"
+    },
+    "alexis": {
+        "name": "Alexis BOUCHER",
+        "phone": "06 81 68 52 87"
+    },
+    "mael": {
+        "name": "Maël ZOUGA",
+        "phone": "07 86 28 92 61"
+    },
+    "maël": {
+        "name": "Maël ZOUGA",
+        "phone": "07 86 28 92 61"
+    },
+    "elise": {
+        "name": "Elise GRATET-TABUREL",
+        "phone": "01 23 45 67 89"
+    }
+}
